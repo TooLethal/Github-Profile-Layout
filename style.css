@@ -1,0 +1,94 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: #c9d1d9;
+}
+
+:root {
+    --font-main: 'Noto Sans', sans-serif;
+    --main-bg: #000;
+    --profile-bg: #0d1117;
+    --profile-color: #c9d1d9;
+    --profile-img-border: #2e343b;
+    --username-font-color: #8b949e;
+    --username-font-weight: 400;
+    --btn-bg: #21262d;
+    --btn-color: #c9d1d9;
+    --btn-bg-hover: #30363d;
+    --btn-border: #373b43;
+    --btn-border-hover: #8c949e;
+}
+
+.profile-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-content{
+    max-height: 600px;
+    min-height: 300px;
+    max-width: 250px;
+    min-width: 100px;
+    color: var(--profile-color);
+    background-color: var(--profile-bg);
+}
+
+img{
+    padding: 0%;
+    margin: 1.4em;
+    max-height: 200px;
+    max-width: 200px;
+    border-radius: 50%;
+    border: 2px solid var(--profile-img-border);
+}
+
+.profile-details{
+    margin: 0.1rem;
+    font-family: var(--font-main);
+}
+
+h2{
+    padding-top: 0%;
+    margin: 0%;
+}
+
+h3{
+    padding-top: 0%;
+    margin: 0%;
+    font-size:small;
+    color: var(--username-font-color);
+    font-family: var(--username-font-weight);
+}
+
+p{
+    font-family: var(--font-main);
+}
+
+button{
+    margin: 1rem;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    color: var(--btn-color);
+    border: 2px solid --btn-border;
+    border-radius: 5px;
+    background-color: var(--btn-bg);
+    max-width: 400px;
+    min-width: 200px;
+    max-height: 30px;
+    min-height: 20px;
+}
+
+button:hover{
+    background-color: var(--btn-bg-hover);
+    border-color: var(--btn-border-hover);
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
